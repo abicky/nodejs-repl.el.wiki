@@ -2,7 +2,11 @@ This is for Spacemacs users who would like to setup **[nodejs-repl](https://gith
 
 # Installation
 
-## Add to dotspacemacs-additional-packages list inside the dotspacemacs/layers function
+Make the following changes to your `.spacemacs` file.  (`SPC f e d`)
+
+## dotspacemacs/layers function
+
+Add `nodejs-repl` to the `dotspacemacs-additional-packages` list.
 
 ```elisp
   dotspacemacs-additional-packages
@@ -11,7 +15,9 @@ This is for Spacemacs users who would like to setup **[nodejs-repl](https://gith
     )
 ```
 
-## Add this to the dotspacemacs/user-config function
+## dotspacemacs/user-config function
+
+Add the following code block to the `dotspacemacs/user-config` function.
 
 ```elisp
   ;; nodejs-repl
@@ -25,9 +31,10 @@ This is for Spacemacs users who would like to setup **[nodejs-repl](https://gith
 
 # Usage
 
-* `, n '` Switch to repl
-* `, n e` Send last expression to repl
-* `, n j` Send current line to repl
-* `, n r` Send region to repl
-* `, n l` Load file into repl
-
+| Key Binding | Description                  |
+| ----------- | ---------------------------- |
+| `, n '`     | Switch to repl               |
+| `, n e`     | Send last expression to repl |
+| `, n j`     | Send current line to repl    |
+| `, n r`     | Send region to repl          |
+| `, n l`     | Load file into repl          |
