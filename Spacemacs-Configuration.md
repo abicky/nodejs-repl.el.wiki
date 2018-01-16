@@ -26,7 +26,8 @@ Add the following code block to the `dotspacemacs/user-config` function.
     (spacemacs/set-leader-keys-for-major-mode 'js2-mode "nj" 'nodejs-repl-send-line)
     (spacemacs/set-leader-keys-for-major-mode 'js2-mode "nr" 'nodejs-repl-send-region)
     (spacemacs/set-leader-keys-for-major-mode 'js2-mode "nl" 'nodejs-repl-load-file)
-    (spacemacs/set-leader-keys-for-major-mode 'js2-mode "n'" 'nodejs-repl-switch-to-repl))
+    (spacemacs/set-leader-keys-for-major-mode 'js2-mode "n'" 'nodejs-repl-switch-to-repl)
+    (spacemacs/set-leader-keys-for-major-mode 'js2-mode "ns" 'nodejs-repl-switch-to-repl))
 ```
 
 # Usage
@@ -34,6 +35,7 @@ Add the following code block to the `dotspacemacs/user-config` function.
 | Key Binding | Description                  |
 | ----------- | ---------------------------- |
 | `, n '`     | Switch to repl               |
+| `, n s`     | Switch to repl               |
 | `, n e`     | Send last expression to repl |
 | `, n j`     | Send current line to repl    |
 | `, n r`     | Send region to repl          |
