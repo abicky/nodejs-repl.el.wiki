@@ -23,7 +23,7 @@ This is for Spacemacs users who would like to setup **[nodejs-repl](https://gith
     (spacemacs/set-leader-keys-for-major-mode 'js2-mode "n'" 'nodejs-repl-switch-to-repl))
 ```
 
-## Usage
+# Usage
 
 * `, n '` Switch to repl
 * `, n e` Send last expression to repl
